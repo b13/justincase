@@ -59,7 +59,7 @@ and 404 pages.
 
 As TYPO3 Core, _justincase_ is licensed under GPL2 or later. See the LICENSE file for more details.
 
-## Background, Credits & Further Maintenance
+## Background
 
 This extension was created as a show-case on what you can do with middlewares for TYPO3 v9 and customize
 so many things. See https://forge.typo3.org/issues/87544 for the initial request.
@@ -67,7 +67,14 @@ so many things. See https://forge.typo3.org/issues/87544 for the initial request
 TYPO3 community often requests functionality, which can be put in small and efficient extensions, and _justincase_ does
 exactly that, without having to burden everything into TYPO3 Core.
 
-_justincase_ was initially created by Daniel Goerz and Benni Mack for [b13, Stuttgart](https://b13.com), with the nice
-support from Matthias Stegmann for providing the extension name.
+## Credits
 
-[Find more TYPO3 extensions we have developed](https://b13.com/useful-typo3-extensions-from-b13-to-you) that help us deliver value in client projects. As part of the way we work, we focus on testing and best practices to ensure long-term performance, reliability, and results in all our code.
+justincase was created by Daniel Goerz and Benni Mack and is maintained by
+[b13 GmbH](https://b13.com/?utm_source=readme&utm_medium=referral&utm_campaign=justincase), Stuttgart, Germany.
+
+Thanks to Matthias Stegmann for providing the extension name.
+
+[Find more TYPO3 extensions we have developed](https://b13.com/typo3-extensions?utm_source=readme&utm_medium=referral&utm_campaign=justincase)
+that help us deliver value in client projects. As part of our work, we focus on
+testing and best practices to ensure long-term performance, reliability, and
+results in all our code.
