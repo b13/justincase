@@ -2,9 +2,9 @@
   "name": "b13/justincase",
   "type": "typo3-cms-extension",
   "description": "With incoming URLs, it does not matter if they are upper/lowercase, they just work.",
-  "homepage": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=justincase",
+  "homepage": "https://b13.com/typo3-extensions/clean-urls?utm_source=packagist&utm_medium=referral&utm_campaign=justincase#just-in-case",
   "support": {
-    "docs": "https://github.com/b13/justincase#readme",
+    "docs": "https://b13.com/typo3-extensions/clean-urls?utm_source=packagist&utm_medium=referral&utm_campaign=justincase#just-in-case",
     "source": "https://github.com/b13/justincase",
     "issues": "https://github.com/b13/justincase/issues"
   },
